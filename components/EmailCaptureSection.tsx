@@ -68,9 +68,7 @@ const EmailCaptureSection = () => {
             transition={fluidTransition}
             className="max-w-[600px] space-y-6"
           >
-            <span className="text-primary text-[11px] font-bold uppercase tracking-[0.4em]">
-              Efficiency at Scale
-            </span>
+            
 
             <h2 className="text-3xl md:text-5xl font-bold tracking-tighter leading-[1.1]">
               Whether you’re an entrepreneur, or an{" "}

@@ -35,9 +35,6 @@ const WhoWeAre = () => {
           transition={fluidTransition}
           className="mb-20 space-y-4"
         >
-          <span className="text-primary text-[11px] font-bold uppercase tracking-[0.3em]">
-            Who We are
-          </span>
           <p className="text-neutral/60 text-lg font-light max-w-[500px] pt-4">
             Scaling a brand shouldn't be a struggle. We replace manual bottlenecks with intelligent systems that ensure your identity stands out and stays consistent.
           </p>

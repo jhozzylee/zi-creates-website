@@ -290,17 +290,6 @@ const WhatWeDo = () => {
           "
         >
           <div className="space-y-4">
-            <span
-              className="
-                text-primary
-                text-[11px]
-                font-bold
-                uppercase
-                tracking-[0.3em]
-              "
-            >
-              Our Ecosystem
-            </span>
 
             <h2
               className="

@@ -68,14 +68,12 @@ const Hero = ({ onOpenBookCall }: HeroProps) => {
         
         {/* Left Side: Text Content */}
         <div className="lg:w-1/2 text-center lg:text-left max-w-[580px]">
-          <motion.span variants={itemVariants} className="inline-block text-primary text-[10px] font-bold uppercase tracking-[0.5em] mb-6">
-            INTELLIGENT CREATIVE SYSTEMS
-          </motion.span>
+          
           
           <motion.h1 variants={itemVariants} className="text-[38px] sm:text-[48px] lg:text-[68px] font-bold leading-[1] tracking-tighter mb-8">
             Transform your <br />
             <span className="text-neutral/20 italic font-light">Vision</span> into an <br />
-            <span className="text-primary">Intelligent Brand</span>
+            <span className="text-primary">Excellence Brand</span>
           </motion.h1>
 
           {/* MOBILE VIDEO AREA */}

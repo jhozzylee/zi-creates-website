@@ -156,7 +156,7 @@ const Testimonials = () => {
           transition={fluidTransition}
           className="mb-16 md:mb-24 text-center md:text-left"
         >
-          <span className="text-primary text-[11px] font-bold uppercase tracking-[0.5em] block mb-4">Social Proof</span>
+          
           <h2 className="text-4xl md:text-6xl font-bold tracking-tighter">
             Stories that make <br />
             <span className="text-neutral/20 italic font-light ">us proud</span>

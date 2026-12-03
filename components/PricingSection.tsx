@@ -222,9 +222,8 @@ const PricingSection = () => {
           transition={fluidTransition}
           className="mb-20"
         >
-          <span className="text-primary text-[11px] font-bold uppercase tracking-[0.4em] block mb-4">Pricing Models</span>
           <h2 className="text-4xl md:text-6xl font-bold tracking-tighter">
-             Adaptive <span className="text-neutral/20 italic font-light">Plans</span>
+             Adaptive Plans
           </h2>
         </motion.div>
 

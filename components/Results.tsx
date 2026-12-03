@@ -70,7 +70,6 @@ const Results = () => {
           className="flex flex-col md:flex-row md:items-end justify-between gap-8"
         >
           <div className="space-y-4">
-            <span className="text-primary text-[11px] font-bold uppercase tracking-[0.4em]">Case Studies</span>
             <h2 className="text-4xl md:text-6xl font-bold tracking-tighter">
               Proof in the <span className="text-neutral/20 italic font-light">Performance</span>
             </h2>

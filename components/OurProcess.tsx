@@ -64,7 +64,6 @@ const OurProcess = () => {
           transition={fluidTransition}
           className="mb-24 md:text-right"
         >
-          <span className="text-primary text-[11px] font-bold uppercase tracking-[0.4em] block mb-4">Our Method</span>
           <h2 className="text-3xl md:text-5xl font-bold tracking-tighter">
             How We Build Your <br />
             <span className="text-neutral/30 italic font-light">Brand Engine</span>
